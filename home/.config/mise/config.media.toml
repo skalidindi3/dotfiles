@@ -1,3 +1,6 @@
+[tools]
+"pypi:yt-dlp" = "latest"
+
 [bootstrap.packages]
 "apt:ffmpeg" = { os = "linux" }
 "brew:ffmpeg" = { os = "macos" }
