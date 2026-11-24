@@ -1,3 +1,7 @@
+[tools]
+# The Git package installs the mpdkeys command.
+"pypi:git+https://github.com/skalidindi3/osxmpdkeys" = { version = "latest", os = ["macos"] }
+
 [bootstrap.packages]
 "brew:mpd" = "latest"
 "brew:mpdscribble" = "latest"
