@@ -6,3 +6,5 @@
 "brew:ffmpeg" = { os = "macos" }
 "apt:libimage-exiftool-perl" = { os = "linux" }
 "brew:exiftool" = { os = "macos" }
+"brew:gpac" = { os = "macos" }
+"brew:mkvtoolnix" = { os = "macos" }

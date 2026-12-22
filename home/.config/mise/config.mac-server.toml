@@ -1,0 +1,7 @@
+# Container tools for macOS servers.
+[bootstrap.packages]
+"brew:colima" = { os = "macos" }
+"brew:container" = { os = "macos" }
+"brew:docker" = { os = "macos" }
+"brew:docker-buildx" = { os = "macos" }
+"brew:docker-compose" = { os = "macos" }

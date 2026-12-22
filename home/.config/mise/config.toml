@@ -29,6 +29,8 @@ pre-tools = [
 
 [bootstrap.packages]
 # system utilities and shared libs use native package manager
+"apt:git" = { os = "linux" }
+"brew:git" = { os = "macos" }
 "apt:curl" = { os = "linux" }
 "brew:curl" = { os = "macos" }
 "apt:wget" = { os = "linux" }
@@ -37,7 +39,10 @@ pre-tools = [
 "brew:rsync" = { os = "macos" }
 "apt:moreutils" = { os = "linux" } # vidir
 "brew:moreutils" = { os = "macos" } # vidir
+"apt:nmap" = { os = "linux" }
+"brew:nmap" = { os = "macos" }
 "apt:net-tools" = { os = "linux" }
+"brew:pstree" = { os = "macos" }
 "apt:tailscale" = { os = "linux" }
 "brew-cask:tailscale-app" = { os = "macos" }
 "apt:xclip" = { os = "linux" }
@@ -62,3 +67,4 @@ pre-tools = [
 "brew-cask:1password-cli" = "latest"
 "brew:fd" = "latest"
 "brew:qrencode" = "latest"
+"brew:p7zip" = { os = "macos" }
