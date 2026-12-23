@@ -1,4 +1,4 @@
-min_version = "2026.10.8"
+min_version = "2026.11.11"
 
 [settings]
 dotfiles.root = "."
@@ -36,11 +36,10 @@ fi
 '''
 
 [tasks.upgrade]
-description = "Refresh package metadata and upgrade configured packages and tools"
+description = "Update mise, packages, tools, repositories and dotfiles"
 raw = true
 run = [
-  "mise bootstrap packages upgrade",
-  "mise upgrade --global",
+  "mise bootstrap --self-update --update --upgrade",
   'uv tool upgrade --all',
 ]
 
