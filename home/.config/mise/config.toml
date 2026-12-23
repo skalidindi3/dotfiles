@@ -31,6 +31,7 @@ pre-tools = [
 # system utilities and shared libs use native package manager
 "apt:git" = { os = "linux" }
 "brew:git" = { os = "macos" }
+"brew:gh" = "latest"
 "apt:curl" = { os = "linux" }
 "brew:curl" = { os = "macos" }
 "apt:wget" = { os = "linux" }
@@ -60,11 +61,11 @@ pre-tools = [
 "brew:zoxide" = "latest"
 "brew:lazygit" = "latest"
 "brew:jq" = "latest"
-"brew-cask:rar" = "latest"
 "brew:dust" = "latest"
 "brew:duf" = "latest"
 "brew:htop" = "latest"
-"brew-cask:1password-cli" = "latest"
+"apt:1password-cli" = { os = "linux" }
+"brew-cask:1password-cli" = { os = "macos" }
 "brew:fd" = "latest"
 "brew:qrencode" = "latest"
 "brew:p7zip" = { os = "macos" }
